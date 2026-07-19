@@ -12,57 +12,15 @@
 </p>
 
 ---
-
-# 📖 Project Overview
-
-This project presents a comprehensive **Exploratory Data Analysis (EDA)** of a retail sales dataset using **Python** and industry-standard data analysis libraries.
-
-The objective is to transform raw transactional data into meaningful business insights by identifying customer purchasing behavior, sales trends, demographic patterns, and product performance.
-
-The analysis follows a structured data analytics workflow including data inspection, cleaning, feature engineering, statistical analysis, visualization, and business recommendations.
-
----
-
-# 🎯 Project Objectives
-
-- Perform data cleaning and preprocessing
-- Explore customer demographics
-- Analyze monthly and quarterly sales trends
-- Evaluate product category performance
-- Identify relationships between numerical variables
-- Generate actionable business recommendations
-- Present findings using professional visualizations
-
----
-
-# 📂 Dataset Information
-
-The dataset contains retail transaction records with customer and sales information.
-
-### Dataset Columns
-
-| Column | Description |
-|---------|-------------|
-| Transaction ID | Unique transaction identifier |
-| Date | Purchase date |
-| Customer ID | Unique customer identifier |
-| Gender | Customer gender |
-| Age | Customer age |
-| Product Category | Purchased product category |
-| Quantity | Number of units purchased |
-| Price per Unit | Price of one unit |
-| Total Amount | Total purchase amount |
-
----
 ## 📈 Monthly Sales Trend
 
 The chart below illustrates the monthly sales performance throughout the year, helping identify seasonal demand patterns and peak business periods.
+
 <p align="center">
-    <img src="images/monthly%20sales%20.png" alt="Monthly Sales" width="850">
+    <img src="./images/Monthly_Sales.png" alt="Monthly Sales Trend" width="850">
 </p>
 
 **Key Insight:** Monthly sales exhibit noticeable fluctuations, highlighting periods of higher customer demand that can inform inventory planning and marketing strategies.
-
 # 🛠️ Technologies Used
 
 - Python
